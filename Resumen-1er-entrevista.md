@@ -10,20 +10,20 @@ Se pide un software capaz de hacerse cargo del proceso de alquiler de propiedade
 Catálogo:
 Contiene las residencias que se pueden adquirir con una o más fotos de las mismas
 Datos que debe tener cada residencia:
-* nombre
-* ubicación
-* descripción
-* precio
-* foto/s
-* código
+* Nombre
+* Ubicación
+* Descripción
+* Precio
+* Foto/s
+* Código
 
 ### Usuarios:
 Tipos de usuario:
-Sin registrar
-Abonado 
-Abonado Premium
-Empleado
-Administrador
+* Sin registrar
+* Abonado 
+* Abonado Premium
+* Empleado
+* Administrador
 
 
 ### Permisos por usuario:
@@ -99,51 +99,42 @@ x
 x
 
 Datos requeridos para ser Usuario de tipo Abonado: 
-    -    Nombre y Apellido
-    -    Correo electrónico
-    -    Edad/Fecha de Nacimiento: Debe ser MAYOR de 18 años.
-    -    Tarjeta de crédito
-
-(El cliente dió a entender que los Empleados/Admin solo requieren nombre, apellido y correo electrónico)
-
-
+    * Nombre y Apellido
+    * Correo electrónico
+    * Edad/Fecha de Nacimiento: Debe ser MAYOR de 18 años.
+    * Tarjeta de crédito
 
 ### Propiedades:
 se deben almacenar:
-nombre
-ubicación
-descripción
-precio por semana
-foto/s
-código
-monto mínimo de subasta
-Histórico de usos por clientes y/o propiedad?
+* Nombre
+* Ubicación
+* Descripción
+* Precio por semana
+* Foto/s
+* Código
+* Monto mínimo de subasta
 
 ### Adquisición de propiedades:
 Para semanas que ocurren dentro de un año a 6 meses a partir del momento actual:
-Los usuarios abonados premium pueden pagar la tarifa dispuesta en el catálogo para reservarlas sin necesidad de someter la propiedad a subasta
-A los 6 meses la propiedad entra en subasta por 3 días
+* Los usuarios abonados premium pueden pagar la tarifa dispuesta en el catálogo para reservarlas sin necesidad de someter la propiedad a subasta
+* A los 6 meses la propiedad entra en subasta por 3 días
 se establece un monto mínimo de subasta
-monto máximo o buyout?
-usuarios abonados y premium pueden participar
-Si la propiedad no posee ninguna puja, entra en el ciclo final de los 6 meses que quedan
-cualquier usuario abonado puede adquirir la propiedad
-La propiedad ahora es elegible para un Hot Sale 
+* Usuarios abonados y premium pueden participar
+Si la propiedad no posee ninguna puja, entra en el ciclo final de los 6 meses que quedan:
+*Cualquier usuario abonado puede adquirir la propiedad
+*La propiedad ahora es elegible para un Hot Sale 
 Todas las adquisiciones hasta ahora consumen 1 crédito
 
 ### Hot Sales:
-Las propiedades elegibles (no pujadas en subasta) pueden entrar en Hot Sale si un Admin o Empleado lo habilita manualmente
-tienen un precio prefijado por el empleado?
-no consumen créditos
-ambos premium y abonados pueden adquirir propiedades en hot sale
-tienen una duración fijada por el empleado?
+* Las propiedades elegibles (no pujadas en subasta) pueden entrar en Hot Sale si un Admin o Empleado lo habilita manualmente
+* No consumen créditos
+* Ambos premium y abonados pueden adquirir propiedades en hot sale
 
 ### Créditos:
-Son consumidos al adquirir una propiedad si no está en Hot Sale
-Se dan 2 por año (se dan 2 a premium y abonados por igual?)
-el “año” comienza desde la fecha de registro del usuario
-se pueden comprar créditos?
+* Son consumidos al adquirir una propiedad si no está en Hot Sale
+* Se dan 2 por año (se dan 2 a premium y abonados por igual?)
+* El “año” comienza desde la fecha de registro del usuario
 
 
 ### Otros datos: 
-    -    Las semanas son de Lunes a Domingo
+* Las semanas son de Lunes a Domingo
