@@ -28,75 +28,14 @@ Tipos de usuario:
 
 ### Permisos por usuario:
 
-//////////// El cuadro no se ve bien, reimplementar
-
-Ver catálogo
-Contactar con página
-Adquirir propiedad para semana en los próximos 6 meses
-Participar en subastas y hot sales
-Adquirir propiedad para semana en los próximos 12 meses
-Comenzar Hot sales
-Crear usuarios tipo empleado
-Agregar residencia nueva
-Usuario s/registrar
-x
-x
-
-
-
-
-
-
-
-
-
-
-
-
-Abonado
-x
-x
-x
-x
-
-
-
-
-
-
-
-
-Abonado Premium
-x
-x
-x
-x
-x
-
-
-
-
-
-
-Empleado
-x
-x
-?
-?
-?
-x
-
-
-?
-Administrador
-x
-x
-x
-x
-x
-x
-x
-x
+* Ver catálogo: Usuario s/registar, Abonado, Abonado Premium, Empleado, Administrador.
+* Contactar con página: Usuario s/registar, Abonado, Abonado Premium, Empleado, Administrador.
+* Adquirir propiedad para semana en los próximos 6 meses: Abonado, Abonado Premium, Empleado, Administrador.
+* Participar en subastas y hot sales: Abonado, Abonado Premium, Empleado, Administrador.
+* Adquirir propiedad para semana en los próximos 12 meses: Abonado Premium, Empleado, Administrador.
+* Comenzar Hot sales: Empleado, Administrador.
+* Crear usuarios tipo empleado: Administrador.
+* Agregar residencia nueva: Empleado, Administrador.
 
 ### Datos requeridos para ser Usuario de tipo Abonado: 
 * Nombre y Apellido
