@@ -1,8 +1,6 @@
 # Entrevista a Osvaldo Mantecovich, dueño de Home Switch Home
 
-## Resumen general de la empresa cliente:
 ### Resumen general de la empresa cliente:
-
 Es una empresa que se encarga de una suerte de alquileres entre todos sus abonados para sus diferentes propiedades a lo largo del país, utilizan un sistema propio para ocupar las mismas y actualmente se hace todo de forma manual en sus oficinas situadas en varios lugares del país, con empleados propios.
 
 Descripción general del software solicitado:
