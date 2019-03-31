@@ -10,16 +10,12 @@ Se pide un software capaz de hacerse cargo del proceso de alquiler de propiedade
 Catálogo:
 Contiene las residencias que se pueden adquirir con una o más fotos de las mismas
 Datos que debe tener cada residencia:
-nombre
-ubicación
-descripción
-precio
-foto/s
-código
-Preguntas pendientes:
-Que pasa si le damos click a una propiedad? cómo sería esa pantalla?
-en donde se muestran las semanas disponibles de cada propiedad?
-Qué forma va a tener el catálogo? filtros? por qué parametros se puede filtrar?
+*nombre
+*ubicación
+*descripción
+*precio
+*foto/s
+*código
 
 ### Usuarios:
 Tipos de usuario:
