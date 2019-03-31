@@ -10,12 +10,12 @@ Se pide un software capaz de hacerse cargo del proceso de alquiler de propiedade
 Catálogo:
 Contiene las residencias que se pueden adquirir con una o más fotos de las mismas
 Datos que debe tener cada residencia:
-*nombre
-*ubicación
-*descripción
-*precio
-*foto/s
-*código
+* nombre
+* ubicación
+* descripción
+* precio
+* foto/s
+* código
 
 ### Usuarios:
 Tipos de usuario:
