@@ -1,4 +1,4 @@
-### Entrevista a Osvaldo Mantecovich, dueño de Home Switch Home
+# Entrevista a Osvaldo Mantecovich, dueño de Home Switch Home
 
 ## Resumen general de la empresa cliente:
 
