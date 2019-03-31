@@ -98,11 +98,11 @@ x
 x
 x
 
-Datos requeridos para ser Usuario de tipo Abonado: 
-    * Nombre y Apellido
-    * Correo electrónico
-    * Edad/Fecha de Nacimiento: Debe ser MAYOR de 18 años.
-    * Tarjeta de crédito
+### Datos requeridos para ser Usuario de tipo Abonado: 
+* Nombre y Apellido
+* Correo electrónico
+* Edad/Fecha de Nacimiento: Debe ser MAYOR de 18 años.
+* Tarjeta de crédito
 
 ### Propiedades:
 se deben almacenar:
