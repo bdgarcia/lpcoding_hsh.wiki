@@ -19,3 +19,14 @@
 
 ## Flujos de alto nivel
 
+### Usuario no registrado
+![Flujo de usuario no registrado](https://github.com/bdgarcia/lpcoding_hsh/blob/master/wiki/imagenes/flujo4.jpeg)
+
+### Usuario registrado
+![Flujo de usuario registrado](https://github.com/bdgarcia/lpcoding_hsh/blob/master/wiki/imagenes/flujo1.jpeg?raw=true)
+
+### Usuario premium
+![Flujo de usuario premium](https://github.com/bdgarcia/lpcoding_hsh/blob/master/wiki/imagenes/flujo2.jpeg?raw=true)
+
+### Usuario administrador
+![Flujo de Administrador](https://github.com/bdgarcia/lpcoding_hsh/blob/master/wiki/imagenes/flujo3.jpeg)
