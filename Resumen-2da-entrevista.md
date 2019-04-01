@@ -16,3 +16,6 @@
 * La busqueda de residencias se puede realizar por disponibilidad de fecha, ubicacion, título o etiquetas
 * En el footer se situará el contacto con la empresa, FAQ, ubicaciones de las oficinas, email y contacto telefónico con la empresa(se debe dejar un número de telefono para que se contacte al cliente mas tarde)
 * El hot sale debe destacar en la pantalla de inicio
+
+## Flujos de alto nivel
+
