@@ -8,6 +8,6 @@ Nosotros somos La Plata Coding, formado por Rocío Brindesi, Sebastián Villena 
 ## Documentos de interés:
 
 ### Requerimientos
-[https://drive.google.com/open?id=11QDIjOAWG8w3En9B5Uh6b73qXsneYZQVz6ocTX4ilYY](Documento de requerimientos - SRS)
+[Documento de requerimientos - SRS](https://drive.google.com/open?id=11QDIjOAWG8w3En9B5Uh6b73qXsneYZQVz6ocTX4ilYY)
 
 #### Entrevistas
