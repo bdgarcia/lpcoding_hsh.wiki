@@ -12,4 +12,5 @@ Nosotros somos La Plata Coding, formado por Rocío Brindesi, Sebastián Villena 
 
 #### Entrevistas
 [Primera entrevista - 18/03/2019](https://github.com/bdgarcia/lpcoding_hsh/wiki/Resumen-1er-entrevista)
+
 [Segunda entrevista - 25/03/2019](https://github.com/bdgarcia/lpcoding_hsh/wiki/Resumen-2da-entrevista)
