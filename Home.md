@@ -12,6 +12,8 @@ Nosotros somos La Plata Coding, formado por Rocío Brindesi, Sebastián Villena 
 
 [Plan de Gestión de Proyecto - PGP](https://docs.google.com/document/d/1h1OnsOL7FnPbBpVcDdeD3kMYncDcp4FGdlPYvM5UEwI/edit?usp=sharing)
 
+[Diagrama de Clases - UML](https://drive.google.com/open?id=1aCpoe_Y2BALaZ7HIaP6idvr5mf-dyp7U)
+
 #### Entrevistas
 [Primera entrevista - 18/03/2019](https://github.com/bdgarcia/lpcoding_hsh/wiki/Resumen-1er-entrevista)
 
