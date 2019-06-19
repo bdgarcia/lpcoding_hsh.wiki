@@ -14,7 +14,7 @@ Nosotros somos La Plata Coding, formado por Rocío Brindesi, Sebastián Villena 
 
 [Diagrama de Clases - UML](https://drive.google.com/open?id=1q-Pm7x8ApoOhoaDnP4RIzWSF_rx8xoUk)
 
-[DTE - semana de una propiedad] (https://drive.google.com/open?id=1RSWQ8GUysvDne3t2KlTfI99jfXWOqOOi)
+[DTE - semana de una propiedad](https://drive.google.com/open?id=1RSWQ8GUysvDne3t2KlTfI99jfXWOqOOi)
 
 #### Entrevistas
 [Primera entrevista - 18/03/2019](https://github.com/bdgarcia/lpcoding_hsh/wiki/Resumen-1er-entrevista)
